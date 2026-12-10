@@ -2,7 +2,7 @@
   "ember": {
     "displayName": "Ember",
     "maxHealth": 80,
-    "moveSpeed": 290,
+    "moveSpeed": 310,
     "acceleration": 2600,
     "deceleration": 2400,
     "jumpVelocity": 560,
@@ -17,8 +17,8 @@
   "frost": {
     "displayName": "Frost",
     "maxHealth": 140,
-    "moveSpeed": 270,
-    "acceleration": 2100,
+    "moveSpeed": 220,
+    "acceleration": 2000,
     "deceleration": 2200,
     "jumpVelocity": 540,
     "airJumpVelocity": 0,
