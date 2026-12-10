@@ -1,0 +1,9 @@
+{
+  "slime": {
+    "maxHealth": 40,
+    "speed": 60,
+    "contactDamage": 12,
+    "contactKnockback": 260,
+    "reward": 3
+  }
+}
